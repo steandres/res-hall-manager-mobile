@@ -106,7 +106,7 @@ export const homes: House[] = [
   {
     id: 1,
     title: "Single Student Room Near Campus",
-    image: require("@/assets/images/houses/photo-1600585154340-be6161a56a0c Medium.jpeg"),
+    image: require("@/assets/images/houses/1g.jpg"),
     price: "$180 / month",
     location: "Quito, Ecuador",
     amenities,
@@ -116,7 +116,7 @@ export const homes: House[] = [
   {
     id: 2,
     title: "Modern Shared Dorm Room",
-    image: require("@/assets/images/houses/photo-1599846801418-41948504b405.jpeg"),
+    image: require("@/assets/images/houses/3bl.jpg"),
     price: "$120 / month",
     location: "Guayaquil, Ecuador",
     amenities,
@@ -126,7 +126,7 @@ export const homes: House[] = [
   {
     id: 4,
     title: "Private Furnished Student Room",
-    image: require("@/assets/images/houses/lisa-anna-SI3FW0GfOAI-unsplash.jpg"),
+    image: require("@/assets/images/houses/6g.jpg"),
     price: "$200 / month",
     location: "Cuenca, Ecuador",
     amenities,
@@ -136,7 +136,7 @@ export const homes: House[] = [
   {
     id: 5,
     title: "Cozy Dormitory Room for Students",
-    image: require("@/assets/images/houses/istvan-szitas-nfEb_V98kKY-unsplash.jpg"),
+    image: require("@/assets/images/houses/4w.jpg"),
     price: "$150 / month",
     location: "Loja, Ecuador",
     amenities,
@@ -146,7 +146,7 @@ export const homes: House[] = [
   {
     id: 6,
     title: "Student Residence Room with Natural Light",
-    image: require("@/assets/images/houses/chris-barker-cetZdcNio4Y-unsplash.jpg"),
+    image: require("@/assets/images/houses/7g.jpg"),
     price: "$170 / month",
     location: "Ambato, Ecuador",
     amenities,
@@ -156,7 +156,7 @@ export const homes: House[] = [
   {
     id: 7,
     title: "Affordable Student Dorm Near University",
-    image: require("@/assets/images/houses/photo-1600585154340-be6161a56a0c Medium.jpeg"),
+    image: require("@/assets/images/houses/1g.jpg"),
     price: "$110 / month",
     location: "Riobamba, Ecuador",
     amenities,
@@ -166,7 +166,7 @@ export const homes: House[] = [
   {
     id: 8,
     title: "Premium Student Room in Residence Hall",
-    image: require("@/assets/images/houses/istvan-szitas-nfEb_V98kKY-unsplash.jpg"),
+    image: require("@/assets/images/houses/4w.jpg"),
     price: "$220 / month",
     location: "Manta, Ecuador",
     amenities,
@@ -176,7 +176,7 @@ export const homes: House[] = [
   {
     id: 10,
     title: "Shared Student Room with Study Area",
-    image: require("@/assets/images/houses/lisa-anna-SI3FW0GfOAI-unsplash.jpg"),
+    image: require("@/assets/images/houses/6g.jpg"),
     price: "$130 / month",
     location: "Ibarra, Ecuador",
     amenities,
